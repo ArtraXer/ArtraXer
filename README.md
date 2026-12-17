@@ -1,6 +1,6 @@
-# Hola, soy Ángel Cardoso Parreño. 👋
+# Hola, soy Ángel Cardoso Parreño 👋
 
-Computer engineer from the University of Alicante.
+  Estudiante de último año de Ingeniería Informática en la Universidad de Alicante.
 
 ## Proyectos
 
