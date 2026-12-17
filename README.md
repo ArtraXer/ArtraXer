@@ -21,6 +21,13 @@ Plataforma web para gestionar artículos científicos, proyectos de investigaci�
 - **Frontend:** React, Vite, Tailwind CSS, i18n
 - **Extras:** tests con Jest y Vitest, despliegue en Vercel y Railway
 
+### [OpenReserve](https://github.com/ArtraXer/OpenReserve)
+Plataforma de reserva de salas de reuniones: API REST y frontend con dashboard y calendario.
+
+- **Backend:** Node.js, TypeScript, Express, Prisma, PostgreSQL, JWT, Zod, Swagger
+- **Frontend:** React 19, Vite, Tailwind CSS, shadcn/ui, FullCalendar
+- **Extras:** más de 120 tests con Vitest, CI en GitHub Actions y Docker
+
 ### [Belgardin Guide](https://github.com/ArtraXer/Belgardin-Guide)
 Guía bilingüe (ES/EN) de las Puertas 1 y 2 del raid de Kazeros en Lost Ark: mecánicas, patrones, línea temporal de vida del boss, clips de vídeo y cheatsheets.
 
@@ -30,7 +37,7 @@ Guía bilingüe (ES/EN) de las Puertas 1 y 2 del raid de Kazeros en Lost Ark: me
 
 ## Tecnologías
 
-Python · FastAPI · Node.js · Express · TypeScript · React · Next.js · Tailwind CSS · PostgreSQL · SQLite · Stripe · Docker · GitHub Actions · Jest
+Python · FastAPI · Node.js · Express · TypeScript · React · Next.js · Tailwind CSS · PostgreSQL · SQLite · Stripe · Docker · GitHub Actions · Jest · Vitest · Prisma
 
 ## Contacto
 
