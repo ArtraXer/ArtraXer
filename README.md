@@ -13,6 +13,14 @@ Asistente de estudio con resúmenes, flashcards con repetición espaciada (SM-2)
 - **IA:** Groq (LLM) y Cohere (embeddings), todo en niveles gratuitos
 - **Extras:** tests, CI en GitHub Actions contra SQLite y PostgreSQL, Docker y despliegue en Render, Vercel y Neon
 
+### [SCDI: plataforma de una sociedad científica (TFG)](https://github.com/ArtraXer/TFG-Sociedad-Cientifica)
+Plataforma web para gestionar artículos científicos, proyectos de investigación, comités y la inscripción de pago a eventos.
+
+- **Demo:** https://scdi.vercel.app
+- **Backend:** Node.js, Express, PostgreSQL, autenticación JWT, pagos con Stripe, almacenamiento en Cloudinary, documentación con Swagger
+- **Frontend:** React, Vite, Tailwind CSS, i18n
+- **Extras:** tests con Jest y Vitest, despliegue en Vercel y Railway
+
 ### [Belgardin Guide](https://github.com/ArtraXer/Belgardin-Guide)
 Guía bilingüe (ES/EN) de las Puertas 1 y 2 del raid de Kazeros en Lost Ark: mecánicas, patrones, línea temporal de vida del boss, clips de vídeo y cheatsheets.
 
@@ -22,7 +30,7 @@ Guía bilingüe (ES/EN) de las Puertas 1 y 2 del raid de Kazeros en Lost Ark: me
 
 ## Tecnologías
 
-Python · FastAPI · TypeScript · React · Next.js · Tailwind CSS · PostgreSQL · SQLite · Docker · GitHub Actions
+Python · FastAPI · Node.js · Express · TypeScript · React · Next.js · Tailwind CSS · PostgreSQL · SQLite · Stripe · Docker · GitHub Actions · Jest
 
 ## Contacto
 
